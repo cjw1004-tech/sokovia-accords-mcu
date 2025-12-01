@@ -1,0 +1,8 @@
+{
+  "name": "Sokovia Accords ",
+  "description": "The official United Nations registration portal for Enhanced Individuals under the Sokovia Accords.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
